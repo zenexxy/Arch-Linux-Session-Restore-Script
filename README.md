@@ -28,8 +28,11 @@ sudo pacman -S wmctrl xorg-xprop xorg-xwininfo xorg-xrandr jq
 ## Usage
 
 ./session.sh snapshot
+
 ./session.sh save
+
 ./session.sh restore
+
 ./session.sh show
 
 ## Configuration
